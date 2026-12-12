@@ -1,0 +1,688 @@
+{
+  "courses": [
+    {
+      "id": "en",
+      "name": "अंग्रेज़ी",
+      "flag": "🇬🇧",
+      "locale": "en-US",
+      "vocabulary": [
+        {
+          "word": "Apple",
+          "meaning": "सेब",
+          "pronunciation": "ऐपल"
+        },
+        {
+          "word": "Water",
+          "meaning": "पानी",
+          "pronunciation": "वॉटर"
+        },
+        {
+          "word": "Book",
+          "meaning": "किताब",
+          "pronunciation": "बुक"
+        }
+      ],
+      "sentence": "I eat an apple.",
+      "sentenceMeaning": "मैं एक सेब खाता हूँ।",
+      "grammar": "अंग्रेज़ी में सामान्य वाक्य क्रम: कर्ता + क्रिया + कर्म। उदाहरण: I (मैं) + eat (खाता हूँ) + an apple (एक सेब)।",
+      "quiz": [
+        {
+          "prompt": "Apple का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "\"मैं पानी पीता हूँ\" का सही अनुवाद चुनें।",
+          "answer": "I drink water.",
+          "options": [
+            "I drink water.",
+            "I eat a book.",
+            "Water drinks me."
+          ]
+        },
+        {
+          "prompt": "अंग्रेज़ी वाक्य में सामान्य क्रम क्या है?",
+          "answer": "कर्ता + क्रिया + कर्म",
+          "options": [
+            "कर्ता + क्रिया + कर्म",
+            "कर्म + कर्ता + क्रिया",
+            "क्रिया + कर्म + कर्ता"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr",
+      "name": "फ़्रेंच",
+      "flag": "🇫🇷",
+      "locale": "fr-FR",
+      "vocabulary": [
+        {
+          "word": "Pomme",
+          "meaning": "सेब",
+          "pronunciation": "पोम"
+        },
+        {
+          "word": "Eau",
+          "meaning": "पानी",
+          "pronunciation": "ओ"
+        },
+        {
+          "word": "Livre",
+          "meaning": "किताब",
+          "pronunciation": "लीव्र"
+        }
+      ],
+      "sentence": "Je mange une pomme.",
+      "sentenceMeaning": "मैं एक सेब खाता / खाती हूँ।",
+      "grammar": "फ़्रेंच में संज्ञा के साथ लिंग के अनुसार article बदलता है। une pomme स्त्रीलिंग है।",
+      "quiz": [
+        {
+          "prompt": "Pomme का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "\"पानी\" के लिए सही फ़्रेंच शब्द चुनें।",
+          "answer": "Eau",
+          "options": [
+            "Eau",
+            "Livre",
+            "Pomme"
+          ]
+        },
+        {
+          "prompt": "फ़्रेंच में संज्ञा के साथ क्या बदल सकता है?",
+          "answer": "लिंग के अनुसार article",
+          "options": [
+            "लिंग के अनुसार article",
+            "केवल वाक्य का रंग",
+            "कुछ नहीं"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es",
+      "name": "स्पैनिश",
+      "flag": "🇪🇸",
+      "locale": "es-ES",
+      "vocabulary": [
+        {
+          "word": "Manzana",
+          "meaning": "सेब",
+          "pronunciation": "मानसाना"
+        },
+        {
+          "word": "Agua",
+          "meaning": "पानी",
+          "pronunciation": "आग्वा"
+        },
+        {
+          "word": "Libro",
+          "meaning": "किताब",
+          "pronunciation": "लीब्रो"
+        }
+      ],
+      "sentence": "Como una manzana.",
+      "sentenceMeaning": "मैं एक सेब खाता / खाती हूँ।",
+      "grammar": "स्पैनिश में क्रिया का रूप कर्ता के अनुसार बदलता है। Como का अर्थ है मैं खाता / खाती हूँ।",
+      "quiz": [
+        {
+          "prompt": "Manzana का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "\"किताब\" के लिए सही स्पैनिश शब्द चुनें।",
+          "answer": "Libro",
+          "options": [
+            "Libro",
+            "Agua",
+            "Manzana"
+          ]
+        },
+        {
+          "prompt": "Como का अर्थ क्या है?",
+          "answer": "मैं खाता / खाती हूँ",
+          "options": [
+            "मैं खाता / खाती हूँ",
+            "तुम सोते हो",
+            "वह लिखता है"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de",
+      "name": "जर्मन",
+      "flag": "🇩🇪",
+      "locale": "de-DE",
+      "vocabulary": [
+        {
+          "word": "Apfel",
+          "meaning": "सेब",
+          "pronunciation": "आप्फ़ल"
+        },
+        {
+          "word": "Wasser",
+          "meaning": "पानी",
+          "pronunciation": "वासर"
+        },
+        {
+          "word": "Buch",
+          "meaning": "किताब",
+          "pronunciation": "बूख"
+        }
+      ],
+      "sentence": "Ich esse einen Apfel.",
+      "sentenceMeaning": "मैं एक सेब खाता / खाती हूँ।",
+      "grammar": "जर्मन में संज्ञा का पहला अक्षर बड़ा लिखा जाता है: Apfel, Wasser, Buch।",
+      "quiz": [
+        {
+          "prompt": "Apfel का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "जर्मन में संज्ञा का पहला अक्षर कैसा होता है?",
+          "answer": "बड़ा",
+          "options": [
+            "बड़ा",
+            "हमेशा छोटा",
+            "लिखा नहीं जाता"
+          ]
+        },
+        {
+          "prompt": "\"पानी\" के लिए सही जर्मन शब्द चुनें।",
+          "answer": "Wasser",
+          "options": [
+            "Wasser",
+            "Buch",
+            "Apfel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja",
+      "name": "जापानी",
+      "flag": "🇯🇵",
+      "locale": "ja-JP",
+      "vocabulary": [
+        {
+          "word": "りんご",
+          "meaning": "सेब",
+          "pronunciation": "रिंगो"
+        },
+        {
+          "word": "水",
+          "meaning": "पानी",
+          "pronunciation": "मिज़ु"
+        },
+        {
+          "word": "本",
+          "meaning": "किताब",
+          "pronunciation": "होन"
+        }
+      ],
+      "sentence": "私はりんごを食べます。",
+      "sentenceMeaning": "मैं सेब खाता / खाती हूँ।",
+      "grammar": "जापानी में क्रिया अक्सर वाक्य के अंत में आती है। を कर्म को दर्शाने वाला particle है।",
+      "quiz": [
+        {
+          "prompt": "りんご का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "\"पानी\" के लिए सही जापानी शब्द चुनें।",
+          "answer": "水",
+          "options": [
+            "水",
+            "本",
+            "りんご"
+          ]
+        },
+        {
+          "prompt": "जापानी में क्रिया सामान्यतः कहाँ आती है?",
+          "answer": "वाक्य के अंत में",
+          "options": [
+            "वाक्य के अंत में",
+            "हमेशा शुरुआत में",
+            "कहीं भी नहीं"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ko",
+      "name": "कोरियाई",
+      "flag": "🇰🇷",
+      "locale": "ko-KR",
+      "vocabulary": [
+        {
+          "word": "사과",
+          "meaning": "सेब",
+          "pronunciation": "साग्वा"
+        },
+        {
+          "word": "물",
+          "meaning": "पानी",
+          "pronunciation": "मुल"
+        },
+        {
+          "word": "책",
+          "meaning": "किताब",
+          "pronunciation": "चैक"
+        }
+      ],
+      "sentence": "저는 사과를 먹어요.",
+      "sentenceMeaning": "मैं सेब खाता / खाती हूँ।",
+      "grammar": "कोरियाई में क्रिया प्रायः वाक्य के अंत में आती है। 은/는 विषय बताने वाला particle है।",
+      "quiz": [
+        {
+          "prompt": "사과 का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "\"पानी\" के लिए सही कोरियाई शब्द चुनें।",
+          "answer": "물",
+          "options": [
+            "물",
+            "책",
+            "사과"
+          ]
+        },
+        {
+          "prompt": "कोरियाई में क्रिया सामान्यतः कहाँ आती है?",
+          "answer": "वाक्य के अंत में",
+          "options": [
+            "वाक्य के अंत में",
+            "शुरुआत में",
+            "हर शब्द के पहले"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zh",
+      "name": "चीनी",
+      "flag": "🇨🇳",
+      "locale": "zh-CN",
+      "vocabulary": [
+        {
+          "word": "苹果",
+          "meaning": "सेब",
+          "pronunciation": "पिंगगुओ"
+        },
+        {
+          "word": "水",
+          "meaning": "पानी",
+          "pronunciation": "श्वेई"
+        },
+        {
+          "word": "书",
+          "meaning": "किताब",
+          "pronunciation": "शू"
+        }
+      ],
+      "sentence": "我吃一个苹果。",
+      "sentenceMeaning": "मैं एक सेब खाता / खाती हूँ।",
+      "grammar": "चीनी में शब्दों का क्रम अर्थ समझने में मदद करता है। एक सामान्य क्रम: कर्ता + क्रिया + कर्म।",
+      "quiz": [
+        {
+          "prompt": "苹果 का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "\"किताब\" के लिए सही चीनी शब्द चुनें।",
+          "answer": "书",
+          "options": [
+            "书",
+            "水",
+            "苹果"
+          ]
+        },
+        {
+          "prompt": "सामान्य चीनी वाक्य क्रम क्या है?",
+          "answer": "कर्ता + क्रिया + कर्म",
+          "options": [
+            "कर्ता + क्रिया + कर्म",
+            "कर्म + क्रिया + कर्ता",
+            "केवल क्रिया"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ar",
+      "name": "अरबी",
+      "flag": "🇸🇦",
+      "locale": "ar",
+      "vocabulary": [
+        {
+          "word": "تفاحة",
+          "meaning": "सेब",
+          "pronunciation": "तुफ़्फ़ाहा"
+        },
+        {
+          "word": "ماء",
+          "meaning": "पानी",
+          "pronunciation": "मा"
+        },
+        {
+          "word": "كتاب",
+          "meaning": "किताब",
+          "pronunciation": "किताब"
+        }
+      ],
+      "sentence": "أنا آكل تفاحة.",
+      "sentenceMeaning": "मैं एक सेब खाता / खाती हूँ।",
+      "grammar": "अरबी दाएँ से बाएँ लिखी जाती है। वाक्य का क्रम प्रसंग और शैली के अनुसार बदल सकता है।",
+      "quiz": [
+        {
+          "prompt": "تفاحة का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "\"पानी\" के लिए सही अरबी शब्द चुनें।",
+          "answer": "ماء",
+          "options": [
+            "ماء",
+            "كتاب",
+            "تفاحة"
+          ]
+        },
+        {
+          "prompt": "अरबी किस दिशा में लिखी जाती है?",
+          "answer": "दाएँ से बाएँ",
+          "options": [
+            "दाएँ से बाएँ",
+            "बाएँ से दाएँ",
+            "ऊपर से नीचे"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru",
+      "name": "रूसी",
+      "flag": "🇷🇺",
+      "locale": "ru-RU",
+      "vocabulary": [
+        {
+          "word": "Яблоко",
+          "meaning": "सेब",
+          "pronunciation": "याब्लका"
+        },
+        {
+          "word": "Вода",
+          "meaning": "पानी",
+          "pronunciation": "वदा"
+        },
+        {
+          "word": "Книга",
+          "meaning": "किताब",
+          "pronunciation": "क्निगा"
+        }
+      ],
+      "sentence": "Я ем яблоко.",
+      "sentenceMeaning": "मैं एक सेब खाता / खाती हूँ।",
+      "grammar": "रूसी में संज्ञा का रूप वाक्य में उसकी भूमिका के अनुसार बदल सकता है।",
+      "quiz": [
+        {
+          "prompt": "Яблоко का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "\"किताब\" के लिए सही रूसी शब्द चुनें।",
+          "answer": "Книга",
+          "options": [
+            "Книга",
+            "Вода",
+            "Яблоко"
+          ]
+        },
+        {
+          "prompt": "रूसी में संज्ञा का रूप किससे बदल सकता है?",
+          "answer": "वाक्य में उसकी भूमिका से",
+          "options": [
+            "वाक्य में उसकी भूमिका से",
+            "शब्द की लंबाई से",
+            "कुछ नहीं"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt",
+      "name": "पुर्तगाली",
+      "flag": "🇵🇹",
+      "locale": "pt-PT",
+      "vocabulary": [
+        {
+          "word": "Maçã",
+          "meaning": "सेब",
+          "pronunciation": "मसाँ"
+        },
+        {
+          "word": "Água",
+          "meaning": "पानी",
+          "pronunciation": "आग्वा"
+        },
+        {
+          "word": "Livro",
+          "meaning": "किताब",
+          "pronunciation": "लीव्रो"
+        }
+      ],
+      "sentence": "Eu como uma maçã.",
+      "sentenceMeaning": "मैं एक सेब खाता / खाती हूँ।",
+      "grammar": "पुर्तगाली में विशेषण अक्सर संज्ञा के लिंग और वचन से मेल खाते हैं।",
+      "quiz": [
+        {
+          "prompt": "Maçã का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "\"पानी\" के लिए सही पुर्तगाली शब्द चुनें।",
+          "answer": "Água",
+          "options": [
+            "Água",
+            "Livro",
+            "Maçã"
+          ]
+        },
+        {
+          "prompt": "पुर्तगाली में विशेषण किससे मेल खा सकते हैं?",
+          "answer": "संज्ञा के लिंग और वचन से",
+          "options": [
+            "संज्ञा के लिंग और वचन से",
+            "केवल विराम चिह्न से",
+            "किसी चीज़ से नहीं"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it",
+      "name": "इतालवी",
+      "flag": "🇮🇹",
+      "locale": "it-IT",
+      "vocabulary": [
+        {
+          "word": "Mela",
+          "meaning": "सेब",
+          "pronunciation": "मेला"
+        },
+        {
+          "word": "Acqua",
+          "meaning": "पानी",
+          "pronunciation": "आक्वा"
+        },
+        {
+          "word": "Libro",
+          "meaning": "किताब",
+          "pronunciation": "लीब्रो"
+        }
+      ],
+      "sentence": "Mangio una mela.",
+      "sentenceMeaning": "मैं एक सेब खाता / खाती हूँ।",
+      "grammar": "इतालवी में क्रिया का अंत कर्ता के अनुसार बदलता है; Mangio का अर्थ है मैं खाता / खाती हूँ।",
+      "quiz": [
+        {
+          "prompt": "Mela का हिंदी अर्थ क्या है?",
+          "answer": "सेब",
+          "options": [
+            "सेब",
+            "पानी",
+            "किताब"
+          ],
+          "mode": "write",
+          "picture": "🍎"
+        },
+        {
+          "prompt": "\"पानी\" के लिए सही इतालवी शब्द चुनें।",
+          "answer": "Acqua",
+          "options": [
+            "Acqua",
+            "Libro",
+            "Mela"
+          ]
+        },
+        {
+          "prompt": "Mangio का अर्थ क्या है?",
+          "answer": "मैं खाता / खाती हूँ",
+          "options": [
+            "मैं खाता / खाती हूँ",
+            "तुम पढ़ते हो",
+            "वह पीता है"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hi",
+      "name": "हिंदी",
+      "flag": "🇮🇳",
+      "locale": "hi-IN",
+      "vocabulary": [
+        {
+          "word": "विद्यालय",
+          "meaning": "पढ़ने की जगह",
+          "pronunciation": "विद्यालाय"
+        },
+        {
+          "word": "मित्रता",
+          "meaning": "दोस्ती",
+          "pronunciation": "मित्रता"
+        },
+        {
+          "word": "प्रकृति",
+          "meaning": "कुदरत",
+          "pronunciation": "प्रकृति"
+        }
+      ],
+      "sentence": "मुझे प्रकृति से प्रेम है।",
+      "sentenceMeaning": "मुझे कुदरत बहुत पसंद है।",
+      "grammar": "हिंदी में सामान्य वाक्य क्रम: कर्ता + कर्म + क्रिया। उदाहरण: मैं (कर्ता) + किताब (कर्म) + पढ़ता हूँ (क्रिया)।",
+      "quiz": [
+        {
+          "prompt": "मित्रता का अर्थ क्या है?",
+          "answer": "दोस्ती",
+          "options": [
+            "दोस्ती",
+            "किताब",
+            "पानी"
+          ],
+          "mode": "write",
+          "picture": "🤝"
+        },
+        {
+          "prompt": "हिंदी में सामान्य वाक्य क्रम क्या है?",
+          "answer": "कर्ता + कर्म + क्रिया",
+          "options": [
+            "कर्ता + कर्म + क्रिया",
+            "कर्ता + क्रिया + कर्म",
+            "क्रिया + कर्ता + कर्म"
+          ]
+        },
+        {
+          "prompt": "\"प्रकृति\" का सरल अर्थ क्या है?",
+          "answer": "कुदरत",
+          "options": [
+            "कुदरत",
+            "विद्यालय",
+            "मित्रता"
+          ]
+        }
+      ]
+    }
+  ]
+}
